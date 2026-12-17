@@ -556,7 +556,7 @@
             "name": "Pensamento computacional: fundamentos da computação e lógica de programação",
             "lastAccessTime": 1784564067000,
             "id": 4796,
-            "progress": 33,
+            "progress": 32,
             "readyToFinish": false
         },
         {
@@ -565,7 +565,7 @@
             "name": "Iniciando em dados: aprendendo Python",
             "lastAccessTime": 1784468884000,
             "id": 4808,
-            "progress": 7,
+            "progress": 8,
             "readyToFinish": false
         },
         {
@@ -1204,12 +1204,12 @@
             "code": "analise-de-dados",
             "name": "Análise de Dados",
             "url": "/career/path/analise-de-dados",
-            "lastAccessTime": 1784557687000,
+            "lastAccessTime": 1784468884000,
             "kind": "CAREER_PATH",
-            "totalCourses": 59,
-            "finishedCourses": 2,
-            "totalSteps": 59,
-            "finishedSteps": 2,
+            "totalCourses": 46,
+            "finishedCourses": 1,
+            "totalSteps": 46,
+            "finishedSteps": 1,
             "color": "#a7d156",
             "author": ""
         },
@@ -1234,9 +1234,9 @@
             "url": "/career/path/social-media-marketing",
             "lastAccessTime": 1773147750000,
             "kind": "CAREER_PATH",
-            "totalCourses": 25,
+            "totalCourses": 24,
             "finishedCourses": 2,
-            "totalSteps": 25,
+            "totalSteps": 24,
             "finishedSteps": 2,
             "color": "#ff8c2a",
             "author": ""
